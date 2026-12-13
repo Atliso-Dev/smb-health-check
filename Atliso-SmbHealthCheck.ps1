@@ -1,3 +1,18 @@
+<#PSScriptInfo
+.VERSION 1.0.1
+.GUID 53618a31-0fe6-4abe-be0a-2cb0663c34a5
+.AUTHOR Atliso
+.COMPANYNAME Atliso
+.COPYRIGHT (c) 2026 Atliso. MIT License.
+.TAGS SMB Signing Windows11 24H2 Intune Audit
+.LICENSEURI https://github.com/Atliso-Dev/smb-health-check/blob/main/LICENSE
+.PROJECTURI https://atliso.com/blog/windows-11-24h2-mapped-drives-smb-fix
+.EXTERNALMODULEDEPENDENCIES
+.REQUIREDSCRIPTS
+.EXTERNALSCRIPTDEPENDENCIES
+.RELEASENOTES Script metadata for the PowerShell Gallery. No change to what the script does.
+#>
+
 <#
 .SYNOPSIS
     Atliso SMB Health Check - audits SMB client posture and live connections
